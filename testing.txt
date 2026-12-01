@@ -2,4 +2,6 @@ Tampilan
 Menu
 Dasboard
 Fitur
-User
+
+Device
+Framework
